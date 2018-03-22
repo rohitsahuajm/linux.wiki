@@ -4,9 +4,7 @@ Welcome to the linux wiki!
 About Spacewalk
 Spacewalk is a free, open source Linux management system. It is upstream community project for Red Hat Satellite server. Using Spacewalk, we can deploy, manage and update packages to Red Hat derived distributions like CentOS, Fedora, and Scientific Linux etc. It has a cool web interface that will help us to view the status of software updates in the clients and initiate update actions. Spacewalk provides provisioning capabilities that enables you to kickstart provision systems and manage and deploy configuration files. It also has virtualization capabilities to enable you to provision, control, manage, and monitor virtual KVM and Xen guests.
 
-Spacewalk Proxy, the upstream version of Red Hat Satellite Proxy product, connects to your central Sapcewalk server and caches the contents from the Central server. Then, it distributes the contents to various geographical locations and reduces the load of the Central Spacewalk server. So, eventually, it reduces the downtime and increases the download speed for the client systems.
-
-In this tutorial let us see how to install spacewalk and how to configure it in CentOS 7 64bit server. The same steps will work on Fedora and Scientific Linux distributions.
+In this tutorial let us see how to install spacewalk and how to configure it in CentOS 7 64bit server.
 
 Features
 Using Spacewalk, you can:
